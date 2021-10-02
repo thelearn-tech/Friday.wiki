@@ -18,9 +18,8 @@ Commands are listed below.
 
 ## Commands
 
-![Img 1](https://raw.githubusercontent.com/thelearn-tech/img/main/IMG_20210718_141105.jpg)
-![Img 2](https://raw.githubusercontent.com/thelearn-tech/img/main/IMG_20210718_140908.jpg)
-**May vary over time**
+![](https://raw.githubusercontent.com/thelearn-tech/img/main/IMG_20211002_114338.jpg)
+![](https://raw.githubusercontent.com/thelearn-tech/img/main/IMG_20211002_114415.jpg)
 
 ### Removing V1.0
 
